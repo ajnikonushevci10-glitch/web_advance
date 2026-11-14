@@ -28,3 +28,40 @@ function twosecondes(minutes) {
 return minutes*60
 }
 console.log(twosecondes(5));
+
+//object
+var car={
+    name:"Mercedes",
+    color:"color",
+    model:"cls63amg",
+    kilometers:270000,
+    year:2007,
+
+    Startengiene:function{
+        alert("vrooooooom!!!") 
+    },
+
+    getkilomiters(){
+     return this.kilometers;
+    },
+
+    set setkilomiters(km) {
+        this.kilometers = km;
+    },
+    
+    get getcolor(){
+        return this.color;
+    },
+
+    set setcolor(newcolor){
+        this.color =newcolor
+    }
+
+
+}
+
+console.log(car.getkilomiters)
+
+car.setkilomiters= 150000;
+
+console.log(car.getkilomiters)
